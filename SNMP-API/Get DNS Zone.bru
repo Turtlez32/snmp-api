@@ -1,0 +1,20 @@
+meta {
+  name: Get DNS Zone
+  type: http
+  seq: 5
+}
+
+get {
+  url: https://ns1.turtleware.au/api/dns/zones/get?token=f33061222346168598f67fe74a8127812ac280a5e2b9ed06686cc770c6d945fa&zone=turtleware.au
+  body: none
+  auth: inherit
+}
+
+params:query {
+  token: f33061222346168598f67fe74a8127812ac280a5e2b9ed06686cc770c6d945fa
+  zone: turtleware.au
+}
+
+settings {
+  encodeUrl: true
+}

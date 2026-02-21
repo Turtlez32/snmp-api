@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "SNMP-API",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
